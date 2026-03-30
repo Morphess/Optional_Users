@@ -30,9 +30,6 @@ public class Main {
         } else {
             System.out.println("User not found by email.");
         }
-
-        userByEmail.map(User::getEmail)
-                .ifPresent(email -> System.out.println("Email: " + email));
         System.out.println();
 
         Optional<List<User>> allUsers = repository.findAllUsers();
